@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+
+> This is Placeholder account for [@AnkitK724](https://github.com/AnkitK724)
+> Kindly Visit there for any kind of connection or support!!!
+
 <!--
 **ChikuX/ChikuX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
